@@ -1,0 +1,85 @@
+<!DOCTYPE rkplugin >
+<document>
+	<!--
+		this code was generated using the rkwarddev package.
+	perhaps don't make changes here, but in the rkwarddev script instead!
+	-->
+	<code file="RangestoNetwork.js" />
+	<help file="RangestoNetwork.rkh" />
+	<!--
+		<dependencies>
+		</dependencies>
+	-->
+	<logic>
+		<!--
+			<convert id="!edit!" sources="!edit!" mode="equals" standard="!edit!" />
+		-->
+		<!--
+			<connect governor="!edit!.state" client="!edit!.enabled" />
+		-->
+	</logic>
+	<dialog label="Ranges to Network">
+		<tabbook>
+			<tab label="Data &amp; Variables" id="tab_DatVrbls">
+				<row id="row_vQCDQCVQCV">
+					<varselector id="var_sel_rng" />
+					<column id="clm_vQCDQCVQCV">
+						<varslot id="rng_data" label="QualCoder Dataframe" source="var_sel_rng" classes="data.frame" required="true" />
+						<frame label="QualCoder Variables" id="frm_QlCdrVrb">
+							<varslot id="rng_idx1" label="Start Index (index1)" source="var_sel_rng" required="true" />
+							<varslot id="rng_idx2" label="End Index (index2)" source="var_sel_rng" required="true" />
+							<varslot id="rng_file" label="File / Document ID (filename)" source="var_sel_rng" required="true" />
+							<varslot id="rng_code" label="Node / Code Name (codename)" source="var_sel_rng" required="true" />
+						</frame>
+						<checkbox id="rng_diag" label="Include Self-Loops (Diagonal &gt; 0)" value="TRUE" />
+					</column>
+				</row>
+			</tab>
+			<tab label="Aesthetics" id="tab_Aesthtcs">
+				<column id="clm_dPLAANFRFK">
+					<dropdown id="rng_layout" label="Plot Layout Algorithm">
+						<option label="Auto / Nicely (layout_nicely)" value="layout_nicely" checked="true" />
+						<option label="Fruchterman-Reingold (Force-directed)" value="layout_with_fr" />
+						<option label="Kamada-Kawai (Spring-based)" value="layout_with_kk" />
+						<option label="Circle (layout_in_circle)" value="layout_in_circle" />
+						<option label="Star (layout_as_star)" value="layout_as_star" />
+						<option label="Grid (layout_on_grid)" value="layout_on_grid" />
+						<option label="Sphere (layout_on_sphere)" value="layout_on_sphere" />
+						<option label="Graphopt (layout_with_graphopt)" value="layout_with_graphopt" />
+						<option label="MDS (Multidimensional Scaling)" value="layout_with_mds" />
+					</dropdown>
+					<frame label="Storytelling with Data (Highlighting)" id="frm_StrytlDH">
+						<input label="Nodes to Highlight (comma separated, e.g. NodeA, NodeB)" id="rng_hl_nodes" />
+						<row id="row_dBCSWDLGE0">
+							<dropdown id="rng_base_col" label="Base Color">
+								<option label="SWD Light Gray (#E0E0E0)" value="#E0E0E0" checked="true" />
+								<option label="Light Blue" value="lightblue" />
+								<option label="White" value="white" />
+							</dropdown>
+							<dropdown id="rng_hl_col" label="Highlight Color">
+								<option label="SWD Orange (#FF7F0E)" value="#FF7F0E" checked="true" />
+								<option label="SWD Blue (#1F77B4)" value="#1F77B4" />
+								<option label="SWD Red (#941100)" value="#941100" />
+								<option label="Green" value="green" />
+							</dropdown>
+						</row>
+					</frame>
+					<stretch />
+				</column>
+			</tab>
+			<tab label="Graphics Device" id="tab_GrphcsDv">
+				<column id="clm_fGDOWGDOWW">
+					<frame label="Graphics Device (Output Window)" id="frm_GrphcDOW">
+						<row id="row_sW80010040">
+							<spinbox label="Width (px)" id="rng_dev_w" initial="800" min="100" max="4000" />
+							<spinbox label="Height (px)" id="rng_dev_h" initial="800" min="100" max="4000" />
+							<spinbox label="Resolution (ppi)" id="rng_dev_res" initial="120" min="50" max="600" />
+						</row>
+					</frame>
+					<saveobject label="Save igraph object as" checkable="true" checked="true" initial="net_graph_rng" id="rng_save" />
+					<preview label="Preview" id="prv_Preview" />
+				</column>
+			</tab>
+		</tabbook>
+	</dialog>
+</document>

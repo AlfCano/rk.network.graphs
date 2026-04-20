@@ -1,0 +1,19 @@
+Package: rk.network.graphs
+Type: Package
+Title: RKWard Plugin Suite for generating and exporting Network Graphs.
+        Includes SWD coloring, multiple layouts, and Graphics Device
+        control.
+Version: 0.0.1
+Date: 2026-04-19
+Author: Alfonso Cano Robles
+Maintainer: Alfonso Cano Robles <alfonso.cano@correo.buap.mx>
+Enhances: rkward
+Description: RKWard Plugin Suite for generating and exporting Network
+        Graphs. Includes SWD coloring, multiple layouts, and Graphics
+        Device control.
+License: GPL (>= 3)
+Encoding: UTF-8
+LazyLoad: yes
+URL: https://github.com/AlfCano/rk.network.graphs
+Authors@R: person(given="Alfonso", family="Cano Robles",
+        email="alfonso.cano@correo.buap.mx", role=c("aut", "cre"))

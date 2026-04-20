@@ -1,0 +1,117 @@
+<!DOCTYPE
+	rkpluginmap
+>
+<document
+	base_prefix=""
+	namespace="RangestoNetwork"
+	id="RangestoNetwork_rkward"
+	po_id="RangestoNetwork_rkward"
+	priority="medium"
+>
+	<!--
+		this code was generated using the rkwarddev package.
+	perhaps don't make changes here, but in the rkwarddev script instead!
+	-->
+	<!--
+		<dependencies>
+		</dependencies>
+	-->
+	<about
+		name="rk.network.graphs"
+		shortinfo="RKWard Plugin Suite for generating and exporting Network Graphs. Includes SWD coloring, multiple layouts, and Graphics Device control."
+		longinfo="RKWard Plugin Suite for generating and exporting Network Graphs. Includes SWD coloring, multiple layouts, and Graphics Device control."
+		version="0.0.1"
+		releasedate="2026-04-19"
+		url="https://github.com/AlfCano/rk.network.graphs"
+		license="GPL (&gt;= 3)"
+	>
+		<author
+			given="Alfonso"
+			family="Cano Robles"
+			email="alfonso.cano@correo.buap.mx"
+			role="aut, cre"
+		/>
+	</about>
+	<require
+		map="rkward::menu"
+	/>
+	<require
+		map="rkward::embedded"
+	/>
+	<components>
+		<component
+			id="cmp_RangestoNetworkMtrxtNtwrk"
+			label="Matrix to Network"
+			type="standard"
+			file="plugins/MatrixtoNetwork.xml"
+		>
+		</component>
+		<component
+			id="cmp_RangestoNetwrkExprtNtwrks"
+			label="Export Networks"
+			type="standard"
+			file="plugins/ExportNetworks.xml"
+		>
+		</component>
+		<component
+			id="cmp_RangestoNetworkRngstNtwrk"
+			label="Ranges to Network"
+			type="standard"
+			file="plugins/RangestoNetwork.xml"
+		>
+		</component>
+	</components>
+	<hierarchy>
+		<menu
+			id="plots"
+			label="Plots"
+		>
+			<menu
+				id="NetworkGraphs"
+				label="Network Graphs"
+			>
+				<entry
+					component="cmp_RangestoNetworkMtrxtNtwrk"
+				/>
+			</menu>
+		</menu>
+		<menu
+			id="plots"
+			label="Plots"
+		>
+			<menu
+				id="NetworkGraphs"
+				label="Network Graphs"
+			>
+				<entry
+					component="cmp_RangestoNetwrkExprtNtwrks"
+				/>
+			</menu>
+		</menu>
+		<menu
+			id="plots"
+			label="Plots"
+		>
+			<menu
+				id="NetworkGraphs"
+				label="Network Graphs"
+			>
+				<entry
+					component="cmp_RangestoNetworkRngstNtwrk"
+				/>
+			</menu>
+		</menu>
+	</hierarchy>
+	<!--
+		<context
+			id="x11"
+		>
+		</context>
+	-->
+	<!--
+		<context
+			id="import"
+		>
+		</context>
+	-->
+</document>

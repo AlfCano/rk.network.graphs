@@ -1,0 +1,66 @@
+<!DOCTYPE rkhelp >
+<document>
+	<!--
+		this code was generated using the rkwarddev package.
+	perhaps don't make changes here, but in the rkwarddev script instead!
+	-->
+	<title>
+		Ranges to Network
+	</title>
+	<summary>
+	</summary>
+	<usage>
+	</usage>
+	<!--
+		<section id="sct_EDITORDE" title="EDIT OR DELETE ME">
+			EDIT OR DELETE ME
+		</section>
+	-->
+	<settings>
+		<caption id="tab_DatVrbls" />
+		<setting id="rng_data">
+		</setting>
+		<caption id="frm_QlCdrVrb" />
+		<setting id="rng_idx1">
+		</setting>
+		<setting id="rng_idx2">
+		</setting>
+		<setting id="rng_file">
+		</setting>
+		<setting id="rng_code">
+		</setting>
+		<setting id="rng_diag">
+		</setting>
+		<caption id="tab_Aesthtcs" />
+		<setting id="rng_layout">
+		</setting>
+		<caption id="frm_StrytlDH" />
+		<setting id="rng_hl_nodes">
+		</setting>
+		<setting id="rng_base_col">
+		</setting>
+		<setting id="rng_hl_col">
+		</setting>
+		<caption id="tab_GrphcsDv" />
+		<caption id="frm_GrphcDOW" />
+		<setting id="rng_dev_w">
+		</setting>
+		<setting id="rng_dev_h">
+		</setting>
+		<setting id="rng_dev_res">
+		</setting>
+		<setting id="rng_save">
+		</setting>
+	</settings>
+	<!--
+		<related>
+			<ul>
+				<li>
+					<link href="rkward://rhelp/..." />
+				</li>
+			</ul>
+		</related>
+	-->
+	<technical>
+	</technical>
+</document>

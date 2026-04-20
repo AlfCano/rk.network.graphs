@@ -1,0 +1,68 @@
+<!DOCTYPE rkplugin >
+<document>
+	<!--
+		this code was generated using the rkwarddev package.
+	perhaps don't make changes here, but in the rkwarddev script instead!
+	-->
+	<code file="ExportNetworks.js" />
+	<help file="ExportNetworks.rkh" />
+	<!--
+		<dependencies>
+		</dependencies>
+	-->
+	<logic>
+		<!--
+			<convert id="!edit!" sources="!edit!" mode="equals" standard="!edit!" />
+		-->
+		<!--
+			<connect governor="!edit!.state" client="!edit!.enabled" />
+		-->
+	</logic>
+	<dialog label="Export Networks">
+		<tabbook>
+			<tab label="Input &amp; Destination" id="tab_InptDstn">
+				<row id="row_vTLDDODBFN">
+					<varselector id="var_sel_exp" />
+					<column id="clm_vTLDDODBFN">
+						<varslot id="exp_obj" label="Target object (igraph or List)" source="var_sel_exp" required="true" />
+						<frame label="Destination" id="frm_Destintn">
+							<browser label="Output Directory" type="dir" id="exp_dir" />
+							<input label="Base File Name" id="exp_base" initial="network" required="true" />
+						</frame>
+					</column>
+				</row>
+			</tab>
+			<tab label="Export Options" id="tab_ExprtOpt">
+				<column id="clm_fGGEGEXFGT">
+					<frame label="Gephi" id="frm_Gephi">
+						<checkbox id="exp_gexf" label="Export as GEXF (for Gephi)" value="TRUE" checked="true" />
+					</frame>
+					<frame label="Image Export" id="frm_ImgExprt">
+						<checkbox id="exp_img" label="Export as Image" value="TRUE" />
+						<dropdown id="exp_ext" label="Image Format">
+							<option label="PNG" value="png" checked="true" />
+							<option label="PDF" value="pdf" />
+							<option label="SVG" value="svg" />
+						</dropdown>
+						<dropdown id="exp_layout" label="Plot Layout Algorithm">
+							<option label="Auto / Nicely (layout_nicely)" value="layout_nicely" checked="true" />
+							<option label="Fruchterman-Reingold (Force-directed)" value="layout_with_fr" />
+							<option label="Kamada-Kawai (Spring-based)" value="layout_with_kk" />
+							<option label="Circle (layout_in_circle)" value="layout_in_circle" />
+							<option label="Star (layout_as_star)" value="layout_as_star" />
+							<option label="Grid (layout_on_grid)" value="layout_on_grid" />
+							<option label="Sphere (layout_on_sphere)" value="layout_on_sphere" />
+							<option label="Graphopt (layout_with_graphopt)" value="layout_with_graphopt" />
+							<option label="MDS (Multidimensional Scaling)" value="layout_with_mds" />
+						</dropdown>
+						<row id="row_sW19201008">
+							<spinbox label="Width (px)" id="exp_w" initial="1920" min="100" max="8000" />
+							<spinbox label="Height (px)" id="exp_h" initial="1080" min="100" max="8000" />
+							<spinbox label="Resolution (dpi)" id="exp_res" initial="300" min="50" max="600" />
+						</row>
+					</frame>
+				</column>
+			</tab>
+		</tabbook>
+	</dialog>
+</document>

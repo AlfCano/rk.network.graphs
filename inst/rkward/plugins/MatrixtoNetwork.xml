@@ -1,0 +1,88 @@
+<!DOCTYPE rkplugin >
+<document>
+	<!--
+		this code was generated using the rkwarddev package.
+	perhaps don't make changes here, but in the rkwarddev script instead!
+	-->
+	<code file="MatrixtoNetwork.js" />
+	<help file="MatrixtoNetwork.rkh" />
+	<!--
+		<dependencies>
+		</dependencies>
+	-->
+	<logic>
+		<!--
+			<convert id="!edit!" sources="!edit!" mode="equals" standard="!edit!" />
+		-->
+		<!--
+			<connect governor="!edit!.state" client="!edit!.enabled" />
+		-->
+	</logic>
+	<dialog label="Matrix to Network">
+		<tabbook>
+			<tab label="Input &amp; Options" id="tab_InptOptn">
+				<row id="row_vCMDFNNRTR">
+					<varselector id="var_sel_adj" />
+					<column id="clm_vCMDFNNRTR">
+						<varslot id="adj_data" label="Co-occurrence Matrix/Dataframe" source="var_sel_adj" required="true" />
+						<checkbox id="adj_has_rn" label="First column contains Node Names (Row names)" value="TRUE" checked="true" />
+						<frame label="Graph Options" id="frm_GrphOptn">
+							<dropdown id="adj_mode" label="Graph Mode">
+								<option label="Undirected" value="undirected" checked="true" />
+								<option label="Directed" value="directed" />
+								<option label="Max" value="max" />
+							</dropdown>
+							<checkbox id="adj_weighted" label="Weighted Graph" value="TRUE" checked="true" />
+							<checkbox id="adj_diag" label="Include Diagonals (Self-loops)" value="TRUE" />
+						</frame>
+					</column>
+				</row>
+			</tab>
+			<tab label="Aesthetics" id="tab_Aesthtcs">
+				<column id="clm_dPLAANFRFK">
+					<dropdown id="adj_layout" label="Plot Layout Algorithm">
+						<option label="Auto / Nicely (layout_nicely)" value="layout_nicely" checked="true" />
+						<option label="Fruchterman-Reingold (Force-directed)" value="layout_with_fr" />
+						<option label="Kamada-Kawai (Spring-based)" value="layout_with_kk" />
+						<option label="Circle (layout_in_circle)" value="layout_in_circle" />
+						<option label="Star (layout_as_star)" value="layout_as_star" />
+						<option label="Grid (layout_on_grid)" value="layout_on_grid" />
+						<option label="Sphere (layout_on_sphere)" value="layout_on_sphere" />
+						<option label="Graphopt (layout_with_graphopt)" value="layout_with_graphopt" />
+						<option label="MDS (Multidimensional Scaling)" value="layout_with_mds" />
+					</dropdown>
+					<frame label="Storytelling with Data (Highlighting)" id="frm_StrytlDH">
+						<input label="Nodes to Highlight (comma separated, e.g. NodeA, NodeB)" id="adj_hl_nodes" />
+						<row id="row_dBCSWDLGE0">
+							<dropdown id="adj_base_col" label="Base Color">
+								<option label="SWD Light Gray (#E0E0E0)" value="#E0E0E0" checked="true" />
+								<option label="Light Blue" value="lightblue" />
+								<option label="White" value="white" />
+							</dropdown>
+							<dropdown id="adj_hl_col" label="Highlight Color">
+								<option label="SWD Orange (#FF7F0E)" value="#FF7F0E" checked="true" />
+								<option label="SWD Blue (#1F77B4)" value="#1F77B4" />
+								<option label="SWD Red (#941100)" value="#941100" />
+								<option label="Green" value="green" />
+							</dropdown>
+						</row>
+					</frame>
+					<stretch />
+				</column>
+			</tab>
+			<tab label="Graphics Device" id="tab_GrphcsDv">
+				<column id="clm_fGDOWGDOWW">
+					<frame label="Graphics Device (Output Window)" id="frm_GrphcDOW">
+						<row id="row_sW80010040">
+							<spinbox label="Width (px)" id="adj_dev_w" initial="800" min="100" max="4000" />
+							<spinbox label="Height (px)" id="adj_dev_h" initial="800" min="100" max="4000" />
+							<spinbox label="Resolution (ppi)" id="adj_dev_res" initial="120" min="50" max="600" />
+						</row>
+					</frame>
+					<saveobject label="Save igraph object as" checkable="true" checked="true" initial="net_graph_adj" id="adj_save" />
+					<preview label="Preview" id="prv_Preview" />
+				</column>
+			</tab>
+		</tabbook>
+	</dialog>
+</document>

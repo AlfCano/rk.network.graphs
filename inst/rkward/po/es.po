@@ -1,0 +1,203 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: rk.network.graphs 0.0.1\n"
+"Report-Msgid-Bugs-To: alfonso.cano@correo.buap.mx\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Network Graphs"
+msgstr "Gráficos de Redes"
+
+msgid "Ranges to Network"
+msgstr "Rangos a Red"
+
+msgid "Matrix to Network"
+msgstr "Matriz a Red"
+
+msgid "Export Networks"
+msgstr "Exportar Redes"
+
+msgid "Genera una red a partir de rangos solapados usando IRanges."
+msgstr "Genera una red a partir de rangos solapados usando IRanges."
+
+msgid "QualCoder Dataframe"
+msgstr "Dataframe de QualCoder"
+
+msgid "Start Index (index1)"
+msgstr "Índice de Inicio (index1)"
+
+msgid "End Index (index2)"
+msgstr "Índice de Fin (index2)"
+
+msgid "File / Document ID (filename)"
+msgstr "ID de Archivo / Documento (filename)"
+
+msgid "Node / Code Name (codename)"
+msgstr "Nombre del Nodo / Código (codename)"
+
+msgid "Include Self-Loops (Diagonal > 0)"
+msgstr "Incluir Bucles Propios (Diagonal > 0)"
+
+msgid "Save igraph object as"
+msgstr "Guardar objeto igraph como"
+
+msgid "QualCoder Variables"
+msgstr "Variables de QualCoder"
+
+msgid "Data & Variables"
+msgstr "Datos y Variables"
+
+msgid "Aesthetics & Output"
+msgstr "Estética y Salida"
+
+msgid "Convierte una matriz de adyacencia o coocurrencia en una red."
+msgstr "Convierte una matriz de adyacencia o coocurrencia en una red."
+
+msgid "Co-occurrence Matrix/Dataframe"
+msgstr "Matriz/Dataframe de Coocurrencia"
+
+msgid "First column contains Node Names (Row names)"
+msgstr "La primera columna contiene Nombres de Nodos"
+
+msgid "Graph Mode"
+msgstr "Modo del Grafo"
+
+msgid "Undirected"
+msgstr "No dirigido"
+
+msgid "Directed"
+msgstr "Dirigido"
+
+msgid "Max"
+msgstr "Máx"
+
+msgid "Weighted Graph"
+msgstr "Grafo Ponderado"
+
+msgid "Include Diagonals (Self-loops)"
+msgstr "Incluir Diagonales (Bucles propios)"
+
+msgid "Graph Options"
+msgstr "Opciones del Grafo"
+
+msgid "Input & Options"
+msgstr "Entrada y Opciones"
+
+msgid "Exporta objetos igraph (individuales o en lista) a GEXF o imágenes."
+msgstr "Exporta objetos igraph (individuales o en lista) a GEXF o imágenes."
+
+msgid "Target object (igraph or List)"
+msgstr "Objeto destino (igraph o Lista)"
+
+msgid "Output Directory"
+msgstr "Directorio de Salida"
+
+msgid "Base File Name"
+msgstr "Nombre Base del Archivo"
+
+msgid "Export as GEXF (for Gephi)"
+msgstr "Exportar como GEXF (para Gephi)"
+
+msgid "Export as Image"
+msgstr "Exportar como Imagen"
+
+msgid "Image Format"
+msgstr "Formato de Imagen"
+
+msgid "PNG"
+msgstr "PNG"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "SVG"
+msgstr "SVG"
+
+msgid "Width (px)"
+msgstr "Ancho (px)"
+
+msgid "Height (px)"
+msgstr "Alto (px)"
+
+msgid "Resolution (dpi)"
+msgstr "Resolución (dpi)"
+
+msgid "Destination"
+msgstr "Destino"
+
+msgid "Gephi"
+msgstr "Gephi"
+
+msgid "Image Export"
+msgstr "Exportación de Imagen"
+
+msgid "Input & Destination"
+msgstr "Entrada y Destino"
+
+msgid "Export Options"
+msgstr "Opciones de Exportación"
+
+msgid "Plot Layout Algorithm"
+msgstr "Algoritmo de Distribución (Layout)"
+
+msgid "Auto / Nicely (layout_nicely)"
+msgstr "Automático / Óptimo (layout_nicely)"
+
+msgid "Fruchterman-Reingold (Force-directed)"
+msgstr "Fruchterman-Reingold (Basado en fuerzas)"
+
+msgid "Kamada-Kawai (Spring-based)"
+msgstr "Kamada-Kawai (Resortes)"
+
+msgid "Circle (layout_in_circle)"
+msgstr "Círculo (layout_in_circle)"
+
+msgid "Star (layout_as_star)"
+msgstr "Estrella (layout_as_star)"
+
+msgid "Grid (layout_on_grid)"
+msgstr "Cuadrícula (layout_on_grid)"
+
+msgid "Sphere (layout_on_sphere)"
+msgstr "Esfera (layout_on_sphere)"
+
+msgid "Graphopt (layout_with_graphopt)"
+msgstr "Graphopt"
+
+msgid "MDS (Multidimensional Scaling)"
+msgstr "MDS (Escalamiento Multidimensional)"
+
+msgid "Storytelling with Data (Highlighting)"
+msgstr "Storytelling con Datos (Resaltado SWD)"
+
+msgid "Nodes to Highlight (comma separated, e.g. NodeA, NodeB)"
+msgstr "Nodos a Resaltar (separados por coma, ej. NodoA, NodoB)"
+
+msgid "Base Color"
+msgstr "Color Base"
+
+msgid "SWD Light Gray (#E0E0E0)"
+msgstr "Gris Claro SWD (#E0E0E0)"
+
+msgid "Light Blue"
+msgstr "Azul Claro"
+
+msgid "White"
+msgstr "Blanco"
+
+msgid "Highlight Color"
+msgstr "Color de Resaltado"
+
+msgid "SWD Orange (#FF7F0E)"
+msgstr "Naranja SWD (#FF7F0E)"
+
+msgid "SWD Blue (#1F77B4)"
+msgstr "Azul SWD (#1F77B4)"
+
+msgid "SWD Red (#941100)"
+msgstr "Rojo SWD (#941100)"
+
+msgid "Green"
+msgstr "Verde"
